@@ -190,9 +190,3 @@ docker-compose up -d
 - **Accent**: Blue (#3b82f6)
 - **Highlight**: Yellow/Gold (#facc15)
 - **Dark Theme**: Slate (#0f172a to #1e293b)
-
-### Typography
-- **Display**: Plus Jakarta Sans
-- **Body**: Inter
-- **Monospace**: JetBrains Mono
-
