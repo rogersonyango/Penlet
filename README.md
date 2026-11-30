@@ -178,15 +178,6 @@ npm run test
 docker-compose up -d
 ```
 
-### Manual Deployment
-
-1. Set up PostgreSQL database
-2. Configure environment variables
-3. Run migrations: `alembic upgrade head`
-4. Start backend: `gunicorn -w 4 -k uvicorn.workers.UvicornWorker app.main:app`
-5. Build frontend: `npm run build`
-6. Serve frontend with nginx
-
 ## API Documentation
 
 - Swagger UI: `http://localhost:8000/api/v1/docs`
