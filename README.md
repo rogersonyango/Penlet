@@ -148,15 +148,6 @@ BACKEND_CORS_ORIGINS=http://localhost:3000,http://localhost:5173
 - **XSS Protection** with content security headers
 - **CSRF Protection** for form submissions
 
-## PWA Features
-
-- **Offline Support** with service worker caching
-- **Installable** on desktop and mobile
-- **Push Notifications** (configurable)
-- **Responsive Design** for all screen sizes
-
-## Testing
-
 ### Backend
 ```bash
 cd backend
