@@ -148,6 +148,15 @@ BACKEND_CORS_ORIGINS=http://localhost:3000,http://localhost:5173
 - **XSS Protection** with content security headers
 - **CSRF Protection** for form submissions
 
+## PWA Features
+
+- **Offline Support** with service worker caching
+- **Installable** on desktop and mobile
+- **Push Notifications** (configurable)
+- **Responsive Design** for all screen sizes
+
+## Testing
+
 ### Backend
 ```bash
 cd backend
@@ -169,6 +178,15 @@ npm run test
 docker-compose up -d
 ```
 
+### Manual Deployment
+
+1. Set up PostgreSQL database
+2. Configure environment variables
+3. Run migrations: `alembic upgrade head`
+4. Start backend: `gunicorn -w 4 -k uvicorn.workers.UvicornWorker app.main:app`
+5. Build frontend: `npm run build`
+6. Serve frontend with nginx
+
 ## API Documentation
 
 - Swagger UI: `http://localhost:8000/api/v1/docs`
@@ -181,3 +199,25 @@ docker-compose up -d
 - **Accent**: Blue (#3b82f6)
 - **Highlight**: Yellow/Gold (#facc15)
 - **Dark Theme**: Slate (#0f172a to #1e293b)
+
+### Typography
+- **Display**: Plus Jakarta Sans
+- **Body**: Inter
+- **Monospace**: JetBrains Mono
+
+## Roadmap
+
+- [ ] Email verification
+- [ ] Real-time notifications with WebSockets
+- [ ] Video streaming optimization
+- [ ] Advanced analytics dashboard
+- [ ] Mobile app (React Native)
+- [ ] Multi-language support
+
+## Contributing
+
+1. Fork the repository
+2. Create feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit changes (`git commit -m 'Add amazing feature'`)
+4. Push to branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
