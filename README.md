@@ -1,6 +1,6 @@
 # Penlet - Educational Management Platform
 
-A comprehensive role-based Progressive Web Application (PWA) for educational management, designed specifically for Uganda's education system (Senior 1-6).
+Penlet is a comprehensive role-based Progressive Web Application (PWA) for educational management, designed specifically for Uganda's education system (Senior 1-6).
 
 ## Features
 
