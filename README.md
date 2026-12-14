@@ -1,6 +1,6 @@
 # Penlet - Educational Management Platform
 
-A comprehensive role-based Progressive Web Application (PWA) for educational management, designed specifically for Uganda's education system (Senior 1-6).
+Penlet is a comprehensive role-based Progressive Web Application (PWA) for educational management, designed specifically for Uganda's education system (Senior 1-6).
 
 ## Features
 
@@ -204,15 +204,6 @@ docker-compose up -d
 - **Display**: Plus Jakarta Sans
 - **Body**: Inter
 - **Monospace**: JetBrains Mono
-
-## Roadmap
-
-- [ ] Email verification
-- [ ] Real-time notifications with WebSockets
-- [ ] Video streaming optimization
-- [ ] Advanced analytics dashboard
-- [ ] Mobile app (React Native)
-- [ ] Multi-language support
 
 ## Contributing
 
