@@ -192,14 +192,6 @@ docker-compose up -d
 - Swagger UI: `http://localhost:8000/api/v1/docs`
 - ReDoc: `http://localhost:8000/api/v1/redoc`
 
-## Design System
-
-### Colors
-- **Primary**: Purple gradient (#7c3aed to #9333ea)
-- **Accent**: Blue (#3b82f6)
-- **Highlight**: Yellow/Gold (#facc15)
-- **Dark Theme**: Slate (#0f172a to #1e293b)
-
 ### Typography
 - **Display**: Plus Jakarta Sans
 - **Body**: Inter
