@@ -192,10 +192,6 @@ docker-compose up -d
 - Swagger UI: `http://localhost:8000/api/v1/docs`
 - ReDoc: `http://localhost:8000/api/v1/redoc`
 
-### Typography
-- **Display**: Plus Jakarta Sans
-- **Body**: Inter
-- **Monospace**: JetBrains Mono
 
 ## Contributing
 
