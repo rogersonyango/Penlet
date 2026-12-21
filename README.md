@@ -48,14 +48,14 @@ Penlet is a comprehensive role-based Progressive Web Application (PWA) for educa
 penlet/
 ├── backend/
 │   ├── app/
-│   │   ├── api/v1/endpoints/    # API endpoints
-│   │   ├── core/                # Config, security, database
-│   │   ├── models/              # SQLAlchemy models
-│   │   ├── schemas/             # Pydantic schemas
-│   │   ├── services/            # Business logic
-│   │   ├── middleware/          # Rate limiting, security headers
-│   │   └── main.py              # FastAPI app entry
-│   ├── migrations/              # Alembic migrations
+│   │   ├── api/v1/endpoints/    
+│   │   ├── core/                
+│   │   ├── models/              
+│   │   ├── schemas/             
+│   │   ├── services/            
+│   │   ├── middleware/          
+│   │   └── main.py              
+│   ├── migrations/              
 │   ├── requirements.txt
 │   └── alembic.ini
 │
