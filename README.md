@@ -136,18 +136,6 @@ DEBUG=true
 BACKEND_CORS_ORIGINS=http://localhost:3000,http://localhost:5173
 ```
 
-## Security Features
-
-- **JWT Authentication** with access and refresh tokens
-- **Role-Based Access Control** (RBAC)
-- **Rate Limiting** on all endpoints
-- **Password Policy** enforcement
-- **Account Lockout** after failed attempts
-- **Input Validation** with Pydantic
-- **SQL Injection Prevention** with parameterized queries
-- **XSS Protection** with content security headers
-- **CSRF Protection** for form submissions
-
 ## PWA Features
 
 - **Offline Support** with service worker caching
