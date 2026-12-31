@@ -28,19 +28,6 @@ Penlet is a comprehensive role-based Progressive Web Application (PWA) for educa
 - **Content Approval**: Review teacher-uploaded materials
 - **Platform Analytics**: Usage and performance metrics
 
-## 🛠 Tech Stack
-
-### Backend
-- **Framework**: FastAPI (Python 3.11+)
-- **Database**: PostgreSQL with SQLAlchemy ORM
-- **Authentication**: JWT with refresh tokens
-- **Security**: Rate limiting, input validation, password hashing (Argon2)
-
-### Frontend
-- **Framework**: React 18 with Vite
-- **Styling**: Tailwind CSS
-- **State Management**: Zustand + React Query
-- **PWA**: Vite PWA plugin with offline support
 
 ## Project Structure
 
